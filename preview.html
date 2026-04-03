@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Preview - Optimize Main Report</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 2rem; }
+    h1 { margin-bottom: 0.5rem; }
+    .container { display: flex; flex-direction: column; gap: 1rem; }
+    .thumbs { display: flex; gap: 1rem; }
+    .thumbs img { max-width: 45%; border: 1px solid #ccc; }
+    iframe { width: 100%; height: 60vh; border: 1px solid #888; }
+  </style>
+</head>
+<body>
+  <h1>Prévisualisation - Rapport d'optimisation</h1>
+  <p>Images générées depuis le PDF (page 1 &amp; 2).</p>
+  <div class="thumbs">
+    <img src="optimize-main-report-1.png" alt="Page 1" />
+    <img src="optimize-main-report-2.png" alt="Page 2" />
+  </div>
+  <h2>Lecture directe du PDF</h2>
+  <p>Le PDF complet est intégré via un iframe.</p>
+  <iframe src="/workspace/optimize-main-report.pdf" title="PDF complet"></iframe>
+  <p><strong>Serveur HTTP :</strong> démarre <code>/home/damien/.openclaw/serve-tree-temp.sh 8000</code>, puis accède à <a href="http://localhost:8000/preview-report/preview.html" target="_blank">http://localhost:8000/preview-report/preview.html</a> (arrêt automatique après 5 minutes).</p>
+</body>
+</html>
